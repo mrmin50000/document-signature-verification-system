@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Система детекции подписей</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔍 Система контроля наличия подписей</h1>
+            <p>Загрузите документы для автоматического обнаружения подписей с помощью YOLO модели</p>
+        </header>
+
+        <main>
+            <div class="upload-section">
+                <h2>Загрузка файлов</h2>
+                <form id="uploadForm" enctype="multipart/form-data">
+                    <div class="file-input-container">
+                        <input type="file" id="fileInput" multiple accept="image/*,.pdf,.jpg,.jpeg,.png" class="file-input">
+                        <label for="fileInput" class="file-input-label">
+                            <span class="file-input-text">Выберите файлы</span>
+                            <span class="file-input-button">Обзор</span>
+                        </label>
+                    </div>
+                    
+                    <div class="confidence-slider">
+                        <label for="confidence">Порог уверенности: <span id="confidenceValue">0.5</span></label>
+                        <input type="range" id="confidence" name="confidence" min="0.1" max="0.9" step="0.1" value="0.5" class="slider">
+                    </div>
+                    
+                    <button type="submit" id="uploadButton" class="upload-button">
+                        <span id="buttonText">Начать детекцию</span>
+                        <div id="loadingSpinner" class="spinner hidden"></div>
+                    </button>
+                </form>
+                
+                <div id="selectedFiles" class="selected-files"></div>
+            </div>
+
+            <div id="resultsSection" class="results-section hidden">
+                <h2>Результаты детекции</h2>
+                <div id="resultsContainer" class="results-container"></div>
+            </div>
+
+            <div id="errorSection" class="error-section hidden">
+                <h2>Ошибки</h2>
+                <div id="errorContainer" class="error-container"></div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="system-info">
+                <h3>Информация о системе</h3>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <span class="info-label">Модель:</span>
+                        <span class="info-value">YOLO Signature Detection</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Статус:</span>
+                        <span id="systemStatus" class="info-value status-healthy">Загружается...</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
