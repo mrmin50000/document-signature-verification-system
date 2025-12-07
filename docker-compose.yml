@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  signature-detection:
+    build: .
+    container_name: signature-detection-system
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./uploads:/app/uploads
+      - ./results:/app/results
+      - ./reports:/app/reports
+      - ./static:/app/static
+      - ./templates:/app/templates
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped

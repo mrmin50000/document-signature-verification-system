@@ -1,0 +1,46 @@
+[
+  {
+    "filename": "ИПС Стажера_Салтыков.pdf",
+    "total_pages": 2,
+    "pages_with_signatures": 1,
+    "pages_without_signatures": 1,
+    "signatures_count": 2,
+    "details": [
+      {
+        "page_number": 1,
+        "has_signature": false,
+        "signatures_count": 0,
+        "detections": []
+      },
+      {
+        "page_number": 2,
+        "has_signature": true,
+        "signatures_count": 2,
+        "detections": [
+          {
+            "bbox": [
+              532.277587890625,
+              800.4754638671875,
+              671.9588623046875,
+              874.4348754882812
+            ],
+            "confidence": 0.4500042796134949,
+            "class_id": 0,
+            "class_name": "signature"
+          },
+          {
+            "bbox": [
+              532.507568359375,
+              655.9246215820312,
+              650.8850708007812,
+              748.4944458007812
+            ],
+            "confidence": 0.3085651397705078,
+            "class_id": 0,
+            "class_name": "signature"
+          }
+        ]
+      }
+    ]
+  }
+]

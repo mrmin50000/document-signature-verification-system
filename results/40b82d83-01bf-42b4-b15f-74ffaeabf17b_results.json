@@ -1,0 +1,262 @@
+[
+  {
+    "filename": "ИПС Стажера_Кожемякин.pdf",
+    "total_pages": 2,
+    "pages_with_signatures": 1,
+    "pages_without_signatures": 1,
+    "signatures_count": 2,
+    "details": [
+      {
+        "page_number": 1,
+        "has_signature": false,
+        "signatures_count": 0,
+        "detections": []
+      },
+      {
+        "page_number": 2,
+        "has_signature": true,
+        "signatures_count": 2,
+        "detections": [
+          {
+            "bbox": [
+              533.6803588867188,
+              695.4571533203125,
+              649.525634765625,
+              788.186279296875
+            ],
+            "confidence": 0.6223242878913879,
+            "class_id": 0,
+            "class_name": "signature"
+          },
+          {
+            "bbox": [
+              553.872802734375,
+              561.7637939453125,
+              724.1431884765625,
+              619.3628540039062
+            ],
+            "confidence": 0.5137055516242981,
+            "class_id": 0,
+            "class_name": "signature"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "ИПС Стажера_Морозова.pdf",
+    "total_pages": 2,
+    "pages_with_signatures": 1,
+    "pages_without_signatures": 1,
+    "signatures_count": 2,
+    "details": [
+      {
+        "page_number": 1,
+        "has_signature": false,
+        "signatures_count": 0,
+        "detections": []
+      },
+      {
+        "page_number": 2,
+        "has_signature": true,
+        "signatures_count": 2,
+        "detections": [
+          {
+            "bbox": [
+              554.6809692382812,
+              559.9375,
+              723.2471923828125,
+              617.7646484375
+            ],
+            "confidence": 0.6371544003486633,
+            "class_id": 0,
+            "class_name": "signature"
+          },
+          {
+            "bbox": [
+              573.9126586914062,
+              662.8025512695312,
+              692.5062866210938,
+              751.8956909179688
+            ],
+            "confidence": 0.5587190389633179,
+            "class_id": 0,
+            "class_name": "signature"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "ИПС Стажера_Рябоштан.pdf",
+    "total_pages": 2,
+    "pages_with_signatures": 1,
+    "pages_without_signatures": 1,
+    "signatures_count": 2,
+    "details": [
+      {
+        "page_number": 1,
+        "has_signature": false,
+        "signatures_count": 0,
+        "detections": []
+      },
+      {
+        "page_number": 2,
+        "has_signature": true,
+        "signatures_count": 2,
+        "detections": [
+          {
+            "bbox": [
+              533.8275146484375,
+              695.59033203125,
+              649.0469360351562,
+              788.3515014648438
+            ],
+            "confidence": 0.6675928831100464,
+            "class_id": 0,
+            "class_name": "signature"
+          },
+          {
+            "bbox": [
+              554.818359375,
+              559.9766845703125,
+              723.33447265625,
+              617.98193359375
+            ],
+            "confidence": 0.5797054767608643,
+            "class_id": 0,
+            "class_name": "signature"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "ИПС Стажера_Салтыков.pdf",
+    "total_pages": 2,
+    "pages_with_signatures": 1,
+    "pages_without_signatures": 1,
+    "signatures_count": 2,
+    "details": [
+      {
+        "page_number": 1,
+        "has_signature": false,
+        "signatures_count": 0,
+        "detections": []
+      },
+      {
+        "page_number": 2,
+        "has_signature": true,
+        "signatures_count": 2,
+        "detections": [
+          {
+            "bbox": [
+              554.8970336914062,
+              559.6245727539062,
+              723.3275756835938,
+              617.9359130859375
+            ],
+            "confidence": 0.5832879543304443,
+            "class_id": 0,
+            "class_name": "signature"
+          },
+          {
+            "bbox": [
+              533.3209838867188,
+              662.4290771484375,
+              650.877197265625,
+              758.0629272460938
+            ],
+            "confidence": 0.43051010370254517,
+            "class_id": 0,
+            "class_name": "signature"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "Оценочный лист стажера_Кожемякин.pdf",
+    "total_pages": 2,
+    "pages_with_signatures": 0,
+    "pages_without_signatures": 2,
+    "signatures_count": 0,
+    "details": [
+      {
+        "page_number": 1,
+        "has_signature": false,
+        "signatures_count": 0,
+        "detections": []
+      },
+      {
+        "page_number": 2,
+        "has_signature": false,
+        "signatures_count": 0,
+        "detections": []
+      }
+    ]
+  },
+  {
+    "filename": "Оценочный лист стажера_Морозова.pdf",
+    "total_pages": 2,
+    "pages_with_signatures": 0,
+    "pages_without_signatures": 2,
+    "signatures_count": 0,
+    "details": [
+      {
+        "page_number": 1,
+        "has_signature": false,
+        "signatures_count": 0,
+        "detections": []
+      },
+      {
+        "page_number": 2,
+        "has_signature": false,
+        "signatures_count": 0,
+        "detections": []
+      }
+    ]
+  },
+  {
+    "filename": "Оценочный лист стажера_Рябоштан.pdf",
+    "total_pages": 2,
+    "pages_with_signatures": 0,
+    "pages_without_signatures": 2,
+    "signatures_count": 0,
+    "details": [
+      {
+        "page_number": 1,
+        "has_signature": false,
+        "signatures_count": 0,
+        "detections": []
+      },
+      {
+        "page_number": 2,
+        "has_signature": false,
+        "signatures_count": 0,
+        "detections": []
+      }
+    ]
+  },
+  {
+    "filename": "Оценочный лист стажера_Салтыков.pdf",
+    "total_pages": 2,
+    "pages_with_signatures": 0,
+    "pages_without_signatures": 2,
+    "signatures_count": 0,
+    "details": [
+      {
+        "page_number": 1,
+        "has_signature": false,
+        "signatures_count": 0,
+        "detections": []
+      },
+      {
+        "page_number": 2,
+        "has_signature": false,
+        "signatures_count": 0,
+        "detections": []
+      }
+    ]
+  }
+]

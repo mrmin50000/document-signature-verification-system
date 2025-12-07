@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Система контроля наличия подписей</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Заголовок -->
+        <header class="header">
+            <h1><i class="fas fa-signature"></i> Система контроля наличия подписей</h1>
+            <p class="subtitle">Загрузка, обработка и анализ документов на наличие подписей</p>
+        </header>
+
+        <!-- Основной контент -->
+        <main class="main-content">
+            <!-- Панель загрузки -->
+            <div class="upload-section">
+                <h2><i class="fas fa-cloud-upload-alt"></i> Подсистема получения данных</h2>
+                <p>Загрузите PDF документы для проверки подписей</p>
+                
+                <div class="upload-area" id="dropArea">
+                    <i class="fas fa-file-pdf upload-icon"></i>
+                    <h3>Перетащите PDF файлы сюда</h3>
+                    <p>или</p>
+                    <label for="fileInput" class="btn btn-primary">
+                        <i class="fas fa-folder-open"></i> Выберите файлы
+                    </label>
+                    <input type="file" id="fileInput" multiple accept=".pdf" style="display: none;">
+                    <p class="upload-hint">Максимальный размер файла: 50MB</p>
+                </div>
+                
+                <div class="file-list" id="fileList">
+                    <!-- Список файлов будет добавляться сюда -->
+                </div>
+                
+                <div class="upload-actions">
+                    <button id="processBtn" class="btn btn-success" disabled>
+                        <i class="fas fa-play-circle"></i> Начать обработку
+                    </button>
+                    <button id="clearBtn" class="btn btn-secondary">
+                        <i class="fas fa-trash"></i> Очистить список
+                    </button>
+                </div>
+            </div>
+
+            <!-- Панель обработки -->
+            <div class="processing-section" id="processingSection" style="display: none;">
+                <h2><i class="fas fa-cogs"></i> Подсистема обработки данных</h2>
+                <div class="progress-container">
+                    <div class="progress-header">
+                        <span id="progressText">Обработка документов...</span>
+                        <span id="progressPercent">0%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <div class="progress-details" id="progressDetails">
+                        <!-- Детали обработки будут добавляться сюда -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Панель результатов -->
+            <div class="results-section" id="resultsSection" style="display: none;">
+                <h2><i class="fas fa-chart-bar"></i> Результаты обработки</h2>
+                <div class="results-summary" id="resultsSummary">
+                    <!-- Сводная информация -->
+                </div>
+                
+                <div class="results-details" id="resultsDetails">
+                    <!-- Детальная информация -->
+                </div>
+                
+                <div class="report-actions">
+                    <button id="generateReportBtn" class="btn btn-primary">
+                        <i class="fas fa-file-pdf"></i> Сформировать отчет PDF
+                    </button>
+                    <a id="downloadReportBtn" class="btn btn-success" style="display: none;">
+                        <i class="fas fa-download"></i> Скачать отчет
+                    </a>
+                </div>
+            </div>
+
+            <!-- Информационная панель -->
+            <div class="info-section">
+                <h3><i class="fas fa-info-circle"></i> Информация о системе</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-upload"></i>
+                        </div>
+                        <h4>Загрузка документов</h4>
+                        <p>Поддерживается загрузка PDF файлов путем перетаскивания или выбора через диалоговое окно</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h4>Обработка данных</h4>
+                        <p>Используется нейронная сеть YOLOv8 для обнаружения подписей на документах</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-file-export"></i>
+                        </div>
+                        <h4>Формирование отчетов</h4>
+                        <p>Автоматическая генерация детальных отчетов в формате PDF</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Футер -->
+        <footer class="footer">
+            <p>Система контроля наличия подписей &copy; 2024</p>
+            <div class="footer-links">
+                <a href="#" id="healthCheck"><i class="fas fa-heartbeat"></i> Проверка состояния</a>
+                <span id="healthStatus" class="status-healthy"><i class="fas fa-check-circle"></i> Система активна</span>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Модальное окно -->
+    <div class="modal" id="messageModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Сообщение</h3>
+                <button class="modal-close" id="modalClose">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Содержимое модального окна -->
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" id="modalOk">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>

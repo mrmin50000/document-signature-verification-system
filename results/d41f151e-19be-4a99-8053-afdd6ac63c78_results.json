@@ -1,0 +1,46 @@
+[
+  {
+    "filename": "ИПС Стажера_Рябоштан.pdf",
+    "total_pages": 2,
+    "pages_with_signatures": 1,
+    "pages_without_signatures": 1,
+    "signatures_count": 2,
+    "details": [
+      {
+        "page_number": 1,
+        "has_signature": false,
+        "signatures_count": 0,
+        "detections": []
+      },
+      {
+        "page_number": 2,
+        "has_signature": true,
+        "signatures_count": 2,
+        "detections": [
+          {
+            "bbox": [
+              533.8275146484375,
+              695.59033203125,
+              649.0469360351562,
+              788.3515014648438
+            ],
+            "confidence": 0.6675928831100464,
+            "class_id": 0,
+            "class_name": "signature"
+          },
+          {
+            "bbox": [
+              554.818359375,
+              559.9766845703125,
+              723.33447265625,
+              617.98193359375
+            ],
+            "confidence": 0.5797054767608643,
+            "class_id": 0,
+            "class_name": "signature"
+          }
+        ]
+      }
+    ]
+  }
+]

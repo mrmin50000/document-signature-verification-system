@@ -1,0 +1,23 @@
+[
+  {
+    "filename": "Оценочный лист стажера_Салтыков.pdf",
+    "total_pages": 2,
+    "pages_with_signatures": 0,
+    "pages_without_signatures": 2,
+    "signatures_count": 0,
+    "details": [
+      {
+        "page_number": 1,
+        "has_signature": false,
+        "signatures_count": 0,
+        "detections": []
+      },
+      {
+        "page_number": 2,
+        "has_signature": false,
+        "signatures_count": 0,
+        "detections": []
+      }
+    ]
+  }
+]
